@@ -36,7 +36,7 @@ All features are scaled with `StandardScaler` before training and inference.
 
 ## GitHub Repository Link
 
-> _Add your GitHub repository URL here after pushing the code._
+https://github.com/hemant140/ml-classification-assignment2
 
 The repository contains:
 ```
@@ -116,7 +116,7 @@ streamlit run app.py
 
 ## Live Streamlit App
 
-> _Add your Streamlit Community Cloud deployment URL here._
+https://2025ac05694-ml-assignment.streamlit.app/
 
 ---
 
